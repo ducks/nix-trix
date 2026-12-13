@@ -15,11 +15,12 @@
 - Isolated syntax/evaluation/shell runner, tests, Make, CI, Nix/Docker deployment
   definitions and local release preparation.
 
-## Before public launch
+## Post-launch improvements
 
-- Select a repository and deploy target; set public origin/repository URL, DNS/TLS.
+- DONE: public repository, GitHub Pages, DNS, certificate issuance, HTTPS enforcement
+  and live-browser checks for https://nix-trix.dev/.
 - Run the deployment-specific health, backup/restore and restart checks.
-- Human editorial review of the 19 recipes and licenses; confirm the public wording
+- Continue editorial review of the 19 recipes and licenses; confirm the public wording
   of configuration-inspired content against the private discovery report.
 - More runtime evidence. Local-pattern assertions evaluate NixOS options; they do
   not establish actual filesystem isolation or successful restored backups.

@@ -18,8 +18,8 @@ python3 -m http.server 3188 --directory dist/site
 ```
 
 See docs/PAGES.md for the Actions workflow, evidence boundary and custom-domain
-setup. The target domain is nix-trix.dev; registration is complete. A local export
-does not imply that GitHub publication or DNS configuration has happened.
+setup. The site is live at https://nix-trix.dev/ with HTTPS enforced.
+Repository: https://github.com/ducks/nix-trix.
 
 ## Optional server: run locally
 
