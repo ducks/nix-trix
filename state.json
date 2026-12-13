@@ -1,0 +1,759 @@
+{
+  "version": 1,
+  "tables": {
+    "candidates": [
+      [
+        1,
+        "https://discourse.nixos.org/t/190",
+        "About the Guides category",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        2,
+        "https://discourse.nixos.org/t/77306",
+        "Removing Default Apps",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        3,
+        "https://discourse.nixos.org/t/80925",
+        "Getting Calibre working with camoufox and browserforge",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        4,
+        "https://discourse.nixos.org/t/81210",
+        "Accessibility on NixOS",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        5,
+        "https://discourse.nixos.org/t/80576",
+        "Nixmap by Vimjoyer",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        6,
+        "https://discourse.nixos.org/t/80985",
+        "Nix-nvim-kitty: Open files from your file manager in a new tab within an existing Kitty window",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        7,
+        "https://discourse.nixos.org/t/80848",
+        "Tip: keeping AI API keys and endpoint config out of my Nix configs",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        8,
+        "https://discourse.nixos.org/t/63988",
+        "Dead man switch for nixos-rebuild switch / boot",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        9,
+        "https://discourse.nixos.org/t/79950",
+        "PSA: Use nixos.org tarballs for your flake inputs!",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        10,
+        "https://discourse.nixos.org/t/80471",
+        "Setting up calibre-server on NixOS",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        11,
+        "https://discourse.nixos.org/t/79994",
+        "Snappier tarball fetches with Nix",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        12,
+        "https://discourse.nixos.org/t/80020",
+        "Syncthing-config: centralized config for syncthing nodes",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        13,
+        "https://discourse.nixos.org/t/80336",
+        "Want to share howto change gnome login screen on 26.05",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        14,
+        "https://discourse.nixos.org/t/80260",
+        "Rebuild NixOS Offline without `system.includeBuildDependencies`",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        15,
+        "https://discourse.nixos.org/t/79811",
+        "Printer UTAX 3207ci",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        16,
+        "https://discourse.nixos.org/t/80049",
+        "Migrating NixOS configuration.nix inputs from nix-channel to npins and system.nix",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        17,
+        "https://discourse.nixos.org/t/79963",
+        "Nginx segfaulting when used with set-misc (for Authelia)",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        18,
+        "https://discourse.nixos.org/t/77107",
+        "Niri/xwayland-satellite: Black steam window fix",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        19,
+        "https://discourse.nixos.org/t/79891",
+        "My simple multi-package Haskell project template flake",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        20,
+        "https://discourse.nixos.org/t/79812",
+        "My Firefox Nix config, including arkenfox user.js elements, extensions, search engines and cosmetic changes",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        21,
+        "https://discourse.nixos.org/t/79833",
+        "How to Actually Read Nix Error Messages (Without Crying)",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        22,
+        "https://discourse.nixos.org/t/79805",
+        "AmnezaiVPN 5.0.1.5",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        23,
+        "https://discourse.nixos.org/t/79754",
+        "The Flake For Your House - Automating With Nix",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        24,
+        "https://discourse.nixos.org/t/79596",
+        "A collection of amazing Nix blog posts",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        25,
+        "https://discourse.nixos.org/t/79667",
+        "MCHOSE Web Driver Compatibility Fix",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        26,
+        "https://discourse.nixos.org/t/77100",
+        "The Perfect Voice Assistant is a NixOS Module",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        27,
+        "https://discourse.nixos.org/t/40180",
+        "A practical kickstart to home manager",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        28,
+        "https://discourse.nixos.org/t/79084",
+        "Drop-in replacement for darwin.linux-builder with Rosetta support",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        29,
+        "https://discourse.nixos.org/t/79429",
+        "Installing Serum 2 (synthesizer plugin) natively on linux",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        30,
+        "https://discourse.nixos.org/t/68737",
+        "1-click open directories in Dolphin without Plasma",
+        "nixos-guides",
+        "pending",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        31,
+        "https://discourse.nixos.org/t/39",
+        "About the Links category",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        32,
+        "https://discourse.nixos.org/t/81165",
+        "Brix: A fast rewrite of the Nix language and evaluator",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        33,
+        "https://discourse.nixos.org/t/81634",
+        "Stop linking by symbol: from O(symbols) to O(store paths)",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        34,
+        "https://discourse.nixos.org/t/81771",
+        "Changelog: faster evaluation and garbage collection, a tarball cache in",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        35,
+        "https://discourse.nixos.org/t/81762",
+        "Nix-quiz: tricky questions about the nix language",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        36,
+        "https://discourse.nixos.org/t/81760",
+        "Full Time Nix | DAWO with Rutger Putter",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        37,
+        "https://discourse.nixos.org/t/81749",
+        "Flakes Can't Hurt You",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        38,
+        "https://discourse.nixos.org/t/81759",
+        "Full Time Nix | NixCon 2026 Day \u2162",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        39,
+        "https://discourse.nixos.org/t/81418",
+        "SENix: Towards SELinux on NixOS",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        40,
+        "https://discourse.nixos.org/t/80624",
+        "Iets: Fast Nix evaluator and remote-build client in Rust (LLM-ware)",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        41,
+        "https://discourse.nixos.org/t/81527",
+        "After=network.target is a shutdown directive",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        42,
+        "https://discourse.nixos.org/t/81710",
+        "An self-contained Identity Provider with Nixos and Kanidm",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        43,
+        "https://discourse.nixos.org/t/81674",
+        "Post-Quantum GitHub/GitLab SSH on Nixos",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        44,
+        "https://discourse.nixos.org/t/81640",
+        "NixithOS: NixOS without systemd",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        45,
+        "https://discourse.nixos.org/t/81550",
+        "Document your Nix code with Sphinx \u2014 Bonchour.eu Blog",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        46,
+        "https://discourse.nixos.org/t/81384",
+        "Hardening NixOS After I Got Hacked",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        47,
+        "https://discourse.nixos.org/t/81546",
+        "J'ai test\u00e9 NixOS\u2026 et ce n'est pas ce que je pensais!",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        48,
+        "https://discourse.nixos.org/t/81515",
+        "Reproducible Rants Radio",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        49,
+        "https://discourse.nixos.org/t/62729",
+        "SELinux on NixOS",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        50,
+        "https://discourse.nixos.org/t/81336",
+        "Survey on upcoming EU Sovereign Tech Fund",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        51,
+        "https://discourse.nixos.org/t/81270",
+        "IPv6 delegation, an unusually subtle failure mode on my NixOS router",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        52,
+        "https://discourse.nixos.org/t/81315",
+        "Nix2cargo: reproducible cargo locks",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        53,
+        "https://discourse.nixos.org/t/81302",
+        "100% of BIRD configuration in Nix",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        54,
+        "https://discourse.nixos.org/t/81095",
+        "What if every Nix build were bit-reproducible?",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        55,
+        "https://discourse.nixos.org/t/81249",
+        "Drama and Conflict",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        56,
+        "https://discourse.nixos.org/t/81215",
+        "Beer.drv.drv.drv : dynamic derivations",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        57,
+        "https://discourse.nixos.org/t/81172",
+        "`declarative-runtime` - NixOS Service Runtime Configuration Through Terraform Providers",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        58,
+        "https://discourse.nixos.org/t/81107",
+        "Need a quick and dirty Nix cache server? Try copyparty! \u2014 Bonchour.eu Blog",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        59,
+        "https://discourse.nixos.org/t/81133",
+        "Full Time Nix | NixCon 2026 Day \u2161",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ],
+      [
+        60,
+        "https://discourse.nixos.org/t/81131",
+        "Understanding Nix flakes",
+        "nixos-links",
+        "pending",
+        "2026-12-13 20:46:10"
+      ]
+    ],
+    "candidate_details": [
+      [
+        1,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/190\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        2,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/77306\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        3,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/80925\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        4,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81210\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        5,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/80576\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        6,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/80985\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        7,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/80848\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        8,
+        "{\"suggested_tags\": [\"build\"], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/63988\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        9,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/79950\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        10,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/80471\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        11,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/79994\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        12,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/80020\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        13,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/80336\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        14,
+        "{\"suggested_tags\": [\"build\"], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/80260\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        15,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/79811\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        16,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/80049\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        17,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/79963\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        18,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/77107\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        19,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/79891\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        20,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/79812\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        21,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/79833\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        22,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/79805\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        23,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/79754\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        24,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/79596\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        25,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/79667\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        26,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/77100\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        27,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/40180\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        28,
+        "{\"suggested_tags\": [\"build\"], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/79084\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        29,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/79429\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        30,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/68737\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        31,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/39\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        32,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81165\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        33,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81634\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        34,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81771\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        35,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81762\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        36,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81760\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        37,
+        "{\"suggested_tags\": [\"flakes\"], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81749\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        38,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81759\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        39,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81418\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        40,
+        "{\"suggested_tags\": [\"remote\", \"build\"], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/80624\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        41,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81527\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        42,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81710\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        43,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81674\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        44,
+        "{\"suggested_tags\": [\"systemd\"], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81640\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        45,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81550\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        46,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81384\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        47,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81546\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        48,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81515\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        49,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/62729\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        50,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81336\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        51,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81270\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        52,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81315\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        53,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81302\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        54,
+        "{\"suggested_tags\": [\"build\"], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81095\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        55,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81249\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        56,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81215\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        57,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81172\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        58,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81107\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        59,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81133\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        60,
+        "{\"suggested_tags\": [\"flakes\"], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81131\", \"extraction\": \"title-only; untrusted\"}"
+      ]
+    ],
+    "checkpoints": [
+      [
+        "nixos-guides",
+        null,
+        null,
+        "2026-12-13T20:46:04.922068+00:00"
+      ],
+      [
+        "nixos-links",
+        null,
+        null,
+        "2026-12-13T20:46:04.922068+00:00"
+      ]
+    ],
+    "source_events": [
+      [
+        1,
+        "nixos-guides",
+        "ok",
+        "{\"new\": 30, \"duplicates\": 0}",
+        "2026-12-13 20:46:07"
+      ],
+      [
+        2,
+        "nixos-links",
+        "ok",
+        "{\"new\": 30, \"duplicates\": 0}",
+        "2026-12-13 20:46:10"
+      ]
+    ]
+  }
+}
