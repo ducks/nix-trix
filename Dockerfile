@@ -2,6 +2,7 @@ FROM rust:1.94.1-bookworm AS builder
 WORKDIR /build
 COPY Cargo.toml Cargo.lock ./
 COPY src ./src
+COPY migrations ./migrations
 COPY static ./static
 COPY tests ./tests
 COPY trix ./trix

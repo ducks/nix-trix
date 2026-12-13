@@ -2,6 +2,9 @@
 
 ## Implemented
 
+- Daily public source discovery through GitHub Actions, durable checkpoint/lead ledger,
+  downloadable digest and run summary. Metadata leads require editorial review.
+
 - Backend-free GitHub Pages export, browser search, static API snapshots, issue
   submission form and Pages Actions workflow (selected by the user).
 

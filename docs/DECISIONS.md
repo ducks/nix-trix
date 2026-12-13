@@ -39,3 +39,12 @@ in the header and favicon; preserve the original asset and generation brief.
 The user requested creation of the public repository and GitHub Pages hosting
 using the registered nix-trix.dev domain. Use the existing Git identity/configuration
 without overriding it. Keep private discovery reports and operating SQLite local.
+
+## 009 — Scheduled public discovery (2026-12-13)
+Use daily GitHub Actions alongside static Pages hosting; no always-on server is
+needed. Start with Discourse Guides and Links JSON endpoints. Keep public-only candidate and
+checkpoint JSON on a separate discovery-state branch rather than an evictable cache.
+The scanner uses a fresh in-memory database and the shared application SQL schema;
+it cannot accidentally export the local operational queue or private provenance.
+Save partial progress and a review digest, report source failures, and require human
+editorial work before publication. No automatic issues, LLM calls or code execution.

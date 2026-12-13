@@ -1,0 +1,67 @@
+name: Discover recipes
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "43 13 * * *"
+permissions:
+  contents: read
+concurrency:
+  group: public-discovery
+  cancel-in-progress: false
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test scanner
+        run: python3 -m unittest discover -s tests -p 'test_discovery*.py' -v
+      - name: Restore public discovery ledger
+        env:
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          mkdir -p /tmp/discovery-ledger
+          git -C /tmp/discovery-ledger init -b discovery-state
+          git -C /tmp/discovery-ledger remote add origin "https://github.com/$REPOSITORY.git"
+          git ls-remote --heads "https://github.com/$REPOSITORY.git" discovery-state > /tmp/discovery-ref
+          if test -s /tmp/discovery-ref; then
+            git -C /tmp/discovery-ledger fetch --depth=1 origin discovery-state
+            git -C /tmp/discovery-ledger reset --hard FETCH_HEAD
+            test -f /tmp/discovery-ledger/state.json
+          fi
+      - name: Discover public leads
+        id: scan
+        continue-on-error: true
+        run: python3 scripts/discovery_daily.py --state /tmp/discovery-ledger/state.json --output /tmp/discovery-output
+      - name: Save digest and checkpoints
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test -f /tmp/discovery-output/state.json
+          cat /tmp/discovery-output/digest.md >> "$GITHUB_STEP_SUMMARY"
+          cp /tmp/discovery-output/state.json /tmp/discovery-output/digest.json /tmp/discovery-output/digest.md /tmp/discovery-ledger/
+          gh auth setup-git
+          git -C /tmp/discovery-ledger config user.name 'github-actions[bot]'
+          git -C /tmp/discovery-ledger config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C /tmp/discovery-ledger add state.json digest.json digest.md
+          if ! git -C /tmp/discovery-ledger diff --cached --quiet; then
+            git -C /tmp/discovery-ledger commit -m 'Update public discovery digest'
+            git -C /tmp/discovery-ledger push origin HEAD:discovery-state
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: discovery-digest
+          path: /tmp/discovery-output/
+          retention-days: 30
+          if-no-files-found: error
+      - name: Surface source failures after saving partial progress
+        if: steps.scan.outcome == 'failure'
+        run: exit 1

@@ -34,13 +34,7 @@ pub fn open(path: &Path) -> Result<Connection> {
     }
     let conn = Connection::open(path)?;
     conn.busy_timeout(std::time::Duration::from_secs(5))?;
-    conn.execute_batch("PRAGMA journal_mode=WAL; PRAGMA foreign_keys=ON;
-CREATE TABLE IF NOT EXISTS recipes(slug TEXT PRIMARY KEY, data TEXT NOT NULL);
-CREATE VIRTUAL TABLE IF NOT EXISTS recipe_fts USING fts5(slug UNINDEXED,title,description,body,tags,tokenize='unicode61');
-CREATE TABLE IF NOT EXISTS validations(id INTEGER PRIMARY KEY,slug TEXT NOT NULL,data TEXT NOT NULL);
-CREATE TABLE IF NOT EXISTS candidates(id INTEGER PRIMARY KEY,url TEXT UNIQUE NOT NULL,title TEXT NOT NULL,source TEXT NOT NULL,status TEXT NOT NULL DEFAULT 'pending',created TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP);
-CREATE TABLE IF NOT EXISTS checkpoints(source TEXT PRIMARY KEY,etag TEXT,modified TEXT,checked TEXT NOT NULL);
-CREATE TABLE IF NOT EXISTS source_events(id INTEGER PRIMARY KEY,source TEXT NOT NULL,status TEXT NOT NULL,detail TEXT NOT NULL,created TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP);")?;
+    conn.execute_batch(include_str!("../migrations/001.sql"))?;
     Ok(conn)
 }
 pub fn reindex(c: &mut Connection, recipes: &[Recipe]) -> Result<()> {

@@ -1,5 +1,34 @@
 # Discovery and editorial workflow
 
+## Daily GitHub Actions discovery
+
+`Discover recipes` runs daily at 13:43 UTC and can also be started with
+`gh workflow run discovery.yml`. It scans the configured public Guides and Links
+JSON endpoints, respecting robots rules, intervals and conditional requests. GitHub schedules
+are best-effort and can run late; public repository schedules may be disabled after
+60 days without repository activity. Check the Actions tab periodically.
+
+Read the run summary or download its `discovery-digest` artifact (30-day retention).
+The latest `digest.md`, `digest.json` and versioned `state.json` are also retained on
+the `discovery-state` branch. This branch is a public, unreviewed lead ledger, not
+published recipe content. Candidate IDs, URL deduplication and source checkpoints
+survive runner replacement and artifact expiry. Diagnostic history retains 200
+events; candidate URLs remain for deduplication. Nothing scans local configurations,
+reads the operational SQLite database, calls an LLM, executes examples, opens issues,
+or publishes recipes. Sources needing attention fail the run after saving successful
+sources' progress. Corrupt state stops the job without replacing the ledger.
+
+Review the digest, then use the editorial steps below to develop useful leads. The
+daily ledger and local operator queue are separate: copy a chosen URL into local
+curation; IDs are not interchangeable. The automated job never marks leads approved.
+Add reviewed feeds in `config/sources.toml`. To reproduce with isolated state:
+
+```sh
+python3 scripts/discovery_daily.py --state var/public-discovery/state.json --output var/public-discovery
+```
+
+## Local editorial workflow
+
 1. Configure a reviewed public source in `config/sources.toml`.
 2. `make scan` fetches only configured structured endpoints. RSS/Atom and Discourse
    topic JSON adapters are available. Feed entries produce title/URL candidates and
