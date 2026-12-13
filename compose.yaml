@@ -1,0 +1,13 @@
+services:
+  web:
+    build: .
+    ports: ["127.0.0.1:3187:3187"]
+    volumes: ["state:/app/var"]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: 64
+    mem_limit: 512m
+    restart: unless-stopped
+volumes:
+  state:

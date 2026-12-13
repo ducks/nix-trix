@@ -1,0 +1,11 @@
+name = "nix-trix"
+tagline = "Declarative mischief."
+description = "The good bits of Nix, collected."
+base_url = "http://localhost:3187"
+bind = "127.0.0.1:3187"
+database = "var/nix-trix.sqlite"
+content = "trix"
+project_url = "https://getmoist.dev/"
+# Set after creating the public repository; absent means no invented GitHub URL.
+repository_url = "https://github.com/ducks/nix-trix"
+stale_days = 90

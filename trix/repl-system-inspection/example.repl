@@ -1,0 +1,3 @@
+:lf .
+nixosConfigurations.demo.config.services.openssh.enable
+nixosConfigurations.demo.config.system.stateVersion

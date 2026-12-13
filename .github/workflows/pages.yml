@@ -1,0 +1,61 @@
+name: GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 8 * * *"
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.94.1
+        with:
+          components: rustfmt, clippy
+      - run: make setup check
+      - name: Set repository attribution
+        run: |
+          python3 - <<'PY'
+          import os, pathlib
+          p = pathlib.Path('config/pages.toml')
+          p.write_text(p.read_text().replace('repository_url = ""', 'repository_url = "https://github.com/' + os.environ['GITHUB_REPOSITORY'] + '"'))
+          PY
+      - run: cargo run --locked -- --config config/pages.toml export --output dist/site --evidence evidence
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Verify the static site in a browser
+        run: |
+          python3 -m http.server 3188 --bind 127.0.0.1 --directory dist/site &
+          preview_pid=$!
+          trap 'kill "$preview_pid"' EXIT
+          for attempt in 1 2 3 4 5; do
+            if curl --silent --fail http://127.0.0.1:3188/ >/dev/null; then break; fi
+            sleep 1
+          done
+          NIX_TRIX_PREVIEW=http://127.0.0.1:3188 npm run screenshots
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist/site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

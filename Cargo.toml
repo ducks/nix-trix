@@ -1,0 +1,26 @@
+[package]
+name = "nix-trix"
+version = "20261212.0.0"
+edition = "2024"
+license = "MIT"
+description = "Declarative mischief. A searchable field guide to useful Nix techniques."
+publish = false
+
+[dependencies]
+anyhow = "1"
+axum = "0.8"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4", features = ["derive"] }
+pulldown-cmark = "0.13"
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "signal"] }
+toml = "0.8"
+url = "2"
+http-body-util = "0.1"
+tower = { version = "0.5", features = ["util"] }
+
+[dev-dependencies]
+tempfile = "3"

@@ -1,0 +1,10 @@
+/target/
+/dist/
+/var/
+/artifacts/
+*.sqlite*
+__pycache__/
+.env
+config/local.toml
+config/production.toml
+/node_modules/

@@ -1,0 +1,11 @@
+{
+  "slug": "sqlite-before-restic",
+  "record": {
+    "status": "Evaluation passed",
+    "method": "eval",
+    "checked_at": "2026-12-13T03:15:45.352441+00:00",
+    "content_hash": "dea52dade3dbfe182d90ff64475b15af61bd2f8b103cf47d1caf2f583965966d",
+    "environment": "bubblewrap; Linux; no network; 45s; 2GiB address space; 64 processes; 2nhrwv91g6ycpyxvhmvc0xs8p92wp4bk-nix-2.24.9; nixpkgs-source=br706si4f8pzjms39n16gnwfbr6qmika-source",
+    "summary": "The assertions in test.nix evaluated to true. Runtime behavior was not checked."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "sandbox-writable-state",
+  "record": {
+    "status": "Evaluation passed",
+    "method": "eval",
+    "checked_at": "2026-12-13T03:15:44.162836+00:00",
+    "content_hash": "cd8ba514afbbf337f46c22c99d0238e2d9e5d3c453b6d28d2e456a10a85ca647",
+    "environment": "bubblewrap; Linux; no network; 45s; 2GiB address space; 64 processes; 2nhrwv91g6ycpyxvhmvc0xs8p92wp4bk-nix-2.24.9; nixpkgs-source=br706si4f8pzjms39n16gnwfbr6qmika-source",
+    "summary": "The assertions in test.nix evaluated to true. Runtime behavior was not checked."
+  }
+}

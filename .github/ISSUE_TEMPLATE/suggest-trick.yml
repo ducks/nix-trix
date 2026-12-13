@@ -1,0 +1,23 @@
+name: Suggest a Nix trick
+description: Share a public source for a useful, independently actionable technique.
+title: "Source suggestion: "
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Public source URL
+      description: No private repositories, credentials or personal infrastructure details.
+    validations:
+      required: true
+  - type: textarea
+    id: technique
+    attributes:
+      label: What does it let you do?
+      description: Describe the problem it solves and why it is interesting.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Prerequisites and evidence
+      description: Include known platforms, constraints, authors and checks. Leave unknowns unknown.

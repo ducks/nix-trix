@@ -1,0 +1,6 @@
+{
+  "name": "nix-trix-visual-checks",
+  "private": true,
+  "scripts": {"screenshots": "node scripts/screenshots.cjs"},
+  "devDependencies": {"@playwright/test": "1.64.1"}
+}

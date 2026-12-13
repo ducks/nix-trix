@@ -1,0 +1,30 @@
+# Verification record
+
+Work performed locally; no live website deployment claimed.
+
+- PASS: Rust formatting, Clippy with warnings denied, eight behavioral/integration tests.
+- PASS: five deterministic Python discovery tests covering RSS/Atom, checkpoints/304, duplicates, failure retention, private DNS rejection and value-free local scans.
+- PASS: all 19 recipe directories pass the typed content schema.
+- PASS: nine Nix examples parse in a network-disabled bubblewrap runner. These remain Untested.
+- PASS: sandbox-writable-state and sqlite-before-restic test.nix assertions evaluate against Nixpkgs e713fda5ec9fad59317d86214b1ee646a11896ea using Nix 2.24.9. These are Evaluation passed, not runtime verified.
+- PASS: a live robots-respecting NixOS Discourse RSS scan created 30 pending candidates; no content published.
+- PASS: private incremental local scan covered 39 Nix files across three configuration trees, retaining hashes and line matches only.
+- PASS: native optimized Rust binary builds and reports the expected version.
+- INITIAL FAILURE: Nix package linking needed explicit SQLite in buildInputs; the deployment definition was corrected. PASS on rebuild: the x86_64-linux Nix package built and its test suite passed.
+- INITIAL FAILURE: tool sandbox blocked isolated network-namespace creation. The runner was repaired to apply process limits after namespace creation and was run with its own isolation intact. Historical attempts remain in local evidence history.
+- Visual checks: desktop dark layout inspected in a real browser; wizard logo, desktop/mobile and light/dark recipe layouts inspected from real browser captures.
+- NOT RUN: recipe runtime/VM tests, Docker image build, aarch64 build, public deployment, backup restore. No Verified badges were invented.
+
+Generated validation logs and JSON are in ignored var/validation; private discovery reports are outside this repository. Reindexing does not discard evidence or review history.
+
+## Static Pages milestone
+
+- PASS: eight Rust tests, including full Pages export and proof that the exporter
+  does not open an operational database. Five Python discovery tests pass.
+- PASS: static browser search, detail navigation, light-theme persistence, 390px
+  overflow checks, empty results, and no-JavaScript content/fallback messaging.
+- PASS: desktop, mobile, dark and light screenshots inspected with the wizard mark.
+- PASS: public repository created at https://github.com/ducks/nix-trix.
+- Domain registration completed for nix-trix.dev; the deployment result is recorded
+  separately after GitHub Pages and DNS checks. No purchase receipt or private
+  account data is included in this repository.

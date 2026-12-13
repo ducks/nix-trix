@@ -1,0 +1,9 @@
+target
+var
+dist
+artifacts
+.git
+config/local.toml
+config/production.toml
+**/__pycache__
+node_modules

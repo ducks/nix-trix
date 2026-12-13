@@ -1,0 +1,10 @@
+name = "nix-trix"
+tagline = "Declarative mischief."
+description = "The good bits of Nix, collected."
+base_url = "http://localhost:3187"
+bind = "0.0.0.0:3187"
+database = "var/nix-trix.sqlite"
+content = "trix"
+project_url = "https://getmoist.dev/"
+repository_url = "https://github.com/ducks/nix-trix"
+stale_days = 90

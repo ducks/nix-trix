@@ -1,0 +1,13 @@
+# Only operator-reviewed public endpoints are fetched. Submission URLs are never fetched.
+user_agent = "nix-trix/0.1 (+https://getmoist.dev/)"
+min_interval_seconds = 3600
+
+[[sources]]
+id = "nixos-discourse"
+adapter = "feed"
+url = "https://discourse.nixos.org/latest.rss"
+enabled = true
+license = "Review each linked post before adapting; reference metadata only"
+
+# Add RSS/Atom endpoints from documentation, blogs or public GitHub releases.
+# Reddit, arbitrary HTML and authenticated API crawling are intentionally disabled.
