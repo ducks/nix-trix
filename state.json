@@ -481,6 +481,14 @@
         "nixos-links",
         "pending",
         "2026-12-13 20:46:10"
+      ],
+      [
+        61,
+        "https://discourse.nixos.org/t/76039",
+        "UniFi OS Server on nixos",
+        "nixos-guides",
+        "pending",
+        "2026-12-15 10:59:20"
       ]
     ],
     "candidate_details": [
@@ -723,6 +731,10 @@
       [
         60,
         "{\"suggested_tags\": [\"flakes\"], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81131\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        61,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/76039\", \"extraction\": \"title-only; untrusted\"}"
       ]
     ],
     "checkpoints": [
@@ -730,13 +742,13 @@
         "nixos-guides",
         null,
         null,
-        "2026-12-13T20:46:04.922068+00:00"
+        "2026-12-15T10:59:17.464650+00:00"
       ],
       [
         "nixos-links",
         null,
         null,
-        "2026-12-13T20:46:04.922068+00:00"
+        "2026-12-15T10:59:17.464650+00:00"
       ]
     ],
     "source_events": [
@@ -753,6 +765,20 @@
         "ok",
         "{\"new\": 30, \"duplicates\": 0}",
         "2026-12-13 20:46:10"
+      ],
+      [
+        3,
+        "nixos-guides",
+        "ok",
+        "{\"new\": 1, \"duplicates\": 29}",
+        "2026-12-15 10:59:20"
+      ],
+      [
+        4,
+        "nixos-links",
+        "ok",
+        "{\"new\": 0, \"duplicates\": 30}",
+        "2026-12-15 10:59:22"
       ]
     ]
   }
