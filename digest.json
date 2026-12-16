@@ -3,8 +3,8 @@
     {
       "source": "nixos-guides",
       "status": "ok",
-      "new": 1,
-      "duplicates": 29
+      "new": 0,
+      "duplicates": 30
     },
     {
       "source": "nixos-links",
@@ -13,14 +13,7 @@
       "duplicates": 30
     }
   ],
-  "new_candidates": [
-    [
-      61,
-      "UniFi OS Server on nixos",
-      "https://discourse.nixos.org/t/76039",
-      "nixos-guides"
-    ]
-  ],
+  "new_candidates": [],
   "possible_title_duplicates": [],
   "queue": [
     [
