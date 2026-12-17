@@ -2,16 +2,17 @@
 
 Public source leads only. No recipes published, code executed, or validation claimed.
 
-0 new candidates. Queue: 61 pending
+1 new candidates. Queue: 62 pending
 
 <table><tr><th>Source</th><th>Status</th><th>New</th><th>Seen before</th></tr>
 <tr><td>nixos-guides</td><td>ok</td><td>0</td><td>30</td></tr>
-<tr><td>nixos-links</td><td>ok</td><td>0</td><td>30</td></tr>
+<tr><td>nixos-links</td><td>ok</td><td>1</td><td>29</td></tr>
 </table>
 
 ## New leads
 
 <table><tr><th>ID</th><th>Title</th><th>Source URL</th></tr>
+<tr><td>62</td><td>Post-quantum signatures are now stable in Determinate Nix</td><td>https://discourse.nixos.org/t/81842</td></tr>
 </table>
 
 ## Sources requiring attention

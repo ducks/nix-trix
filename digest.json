@@ -9,16 +9,23 @@
     {
       "source": "nixos-links",
       "status": "ok",
-      "new": 0,
-      "duplicates": 30
+      "new": 1,
+      "duplicates": 29
     }
   ],
-  "new_candidates": [],
+  "new_candidates": [
+    [
+      62,
+      "Post-quantum signatures are now stable in Determinate Nix",
+      "https://discourse.nixos.org/t/81842",
+      "nixos-links"
+    ]
+  ],
   "possible_title_duplicates": [],
   "queue": [
     [
       "pending",
-      61
+      62
     ]
   ]
 }

@@ -489,6 +489,14 @@
         "nixos-guides",
         "pending",
         "2026-12-15 10:59:20"
+      ],
+      [
+        62,
+        "https://discourse.nixos.org/t/81842",
+        "Post-quantum signatures are now stable in Determinate Nix",
+        "nixos-links",
+        "pending",
+        "2026-12-17 18:38:16"
       ]
     ],
     "candidate_details": [
@@ -735,6 +743,10 @@
       [
         61,
         "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/76039\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        62,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81842\", \"extraction\": \"title-only; untrusted\"}"
       ]
     ],
     "checkpoints": [
@@ -742,13 +754,13 @@
         "nixos-guides",
         null,
         null,
-        "2026-12-16T21:55:38.740128+00:00"
+        "2026-12-17T18:38:12.198229+00:00"
       ],
       [
         "nixos-links",
         null,
         null,
-        "2026-12-16T21:55:38.740128+00:00"
+        "2026-12-17T18:38:12.198229+00:00"
       ]
     ],
     "source_events": [
@@ -807,6 +819,20 @@
         "ok",
         "{\"new\": 0, \"duplicates\": 30}",
         "2026-12-16 21:55:43"
+      ],
+      [
+        9,
+        "nixos-guides",
+        "ok",
+        "{\"new\": 0, \"duplicates\": 30}",
+        "2026-12-17 18:38:14"
+      ],
+      [
+        10,
+        "nixos-links",
+        "ok",
+        "{\"new\": 1, \"duplicates\": 29}",
+        "2026-12-17 18:38:16"
       ]
     ]
   }
