@@ -15,9 +15,9 @@
   ],
   "new_candidates": [
     [
-      62,
-      "Post-quantum signatures are now stable in Determinate Nix",
-      "https://discourse.nixos.org/t/81842",
+      63,
+      "Install NixOS on Xiaomi Poco X3 Pro",
+      "https://discourse.nixos.org/t/81850",
       "nixos-links"
     ]
   ],
@@ -25,7 +25,7 @@
   "queue": [
     [
       "pending",
-      62
+      63
     ]
   ]
 }

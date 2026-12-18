@@ -2,7 +2,7 @@
 
 Public source leads only. No recipes published, code executed, or validation claimed.
 
-1 new candidates. Queue: 62 pending
+1 new candidates. Queue: 63 pending
 
 <table><tr><th>Source</th><th>Status</th><th>New</th><th>Seen before</th></tr>
 <tr><td>nixos-guides</td><td>ok</td><td>0</td><td>30</td></tr>
@@ -12,7 +12,7 @@ Public source leads only. No recipes published, code executed, or validation cla
 ## New leads
 
 <table><tr><th>ID</th><th>Title</th><th>Source URL</th></tr>
-<tr><td>62</td><td>Post-quantum signatures are now stable in Determinate Nix</td><td>https://discourse.nixos.org/t/81842</td></tr>
+<tr><td>63</td><td>Install NixOS on Xiaomi Poco X3 Pro</td><td>https://discourse.nixos.org/t/81850</td></tr>
 </table>
 
 ## Sources requiring attention

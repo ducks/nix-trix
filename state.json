@@ -497,6 +497,14 @@
         "nixos-links",
         "pending",
         "2026-12-17 18:38:16"
+      ],
+      [
+        63,
+        "https://discourse.nixos.org/t/81850",
+        "Install NixOS on Xiaomi Poco X3 Pro",
+        "nixos-links",
+        "pending",
+        "2026-12-18 18:23:16"
       ]
     ],
     "candidate_details": [
@@ -747,6 +755,10 @@
       [
         62,
         "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81842\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        63,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81850\", \"extraction\": \"title-only; untrusted\"}"
       ]
     ],
     "checkpoints": [
@@ -754,13 +766,13 @@
         "nixos-guides",
         null,
         null,
-        "2026-12-17T18:38:12.198229+00:00"
+        "2026-12-18T18:23:11.074231+00:00"
       ],
       [
         "nixos-links",
         null,
         null,
-        "2026-12-17T18:38:12.198229+00:00"
+        "2026-12-18T18:23:11.074231+00:00"
       ]
     ],
     "source_events": [
@@ -833,6 +845,20 @@
         "ok",
         "{\"new\": 1, \"duplicates\": 29}",
         "2026-12-17 18:38:16"
+      ],
+      [
+        11,
+        "nixos-guides",
+        "ok",
+        "{\"new\": 0, \"duplicates\": 30}",
+        "2026-12-18 18:23:13"
+      ],
+      [
+        12,
+        "nixos-links",
+        "ok",
+        "{\"new\": 1, \"duplicates\": 29}",
+        "2026-12-18 18:23:16"
       ]
     ]
   }
