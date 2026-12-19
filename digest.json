@@ -15,9 +15,9 @@
   ],
   "new_candidates": [
     [
-      63,
-      "Install NixOS on Xiaomi Poco X3 Pro",
-      "https://discourse.nixos.org/t/81850",
+      64,
+      "NixOS Homelab: a year in review",
+      "https://discourse.nixos.org/t/81879",
       "nixos-links"
     ]
   ],
@@ -25,7 +25,7 @@
   "queue": [
     [
       "pending",
-      63
+      64
     ]
   ]
 }

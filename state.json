@@ -505,6 +505,14 @@
         "nixos-links",
         "pending",
         "2026-12-18 18:23:16"
+      ],
+      [
+        64,
+        "https://discourse.nixos.org/t/81879",
+        "NixOS Homelab: a year in review",
+        "nixos-links",
+        "pending",
+        "2026-12-19 17:54:36"
       ]
     ],
     "candidate_details": [
@@ -759,6 +767,10 @@
       [
         63,
         "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81850\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        64,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81879\", \"extraction\": \"title-only; untrusted\"}"
       ]
     ],
     "checkpoints": [
@@ -766,13 +778,13 @@
         "nixos-guides",
         null,
         null,
-        "2026-12-18T18:23:11.074231+00:00"
+        "2026-12-19T17:54:32.534686+00:00"
       ],
       [
         "nixos-links",
         null,
         null,
-        "2026-12-18T18:23:11.074231+00:00"
+        "2026-12-19T17:54:32.534686+00:00"
       ]
     ],
     "source_events": [
@@ -859,6 +871,20 @@
         "ok",
         "{\"new\": 1, \"duplicates\": 29}",
         "2026-12-18 18:23:16"
+      ],
+      [
+        13,
+        "nixos-guides",
+        "ok",
+        "{\"new\": 0, \"duplicates\": 30}",
+        "2026-12-19 17:54:34"
+      ],
+      [
+        14,
+        "nixos-links",
+        "ok",
+        "{\"new\": 1, \"duplicates\": 29}",
+        "2026-12-19 17:54:36"
       ]
     ]
   }
