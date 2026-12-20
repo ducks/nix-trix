@@ -2,17 +2,16 @@
 
 Public source leads only. No recipes published, code executed, or validation claimed.
 
-1 new candidates. Queue: 64 pending
+0 new candidates. Queue: 64 pending
 
 <table><tr><th>Source</th><th>Status</th><th>New</th><th>Seen before</th></tr>
 <tr><td>nixos-guides</td><td>ok</td><td>0</td><td>30</td></tr>
-<tr><td>nixos-links</td><td>ok</td><td>1</td><td>29</td></tr>
+<tr><td>nixos-links</td><td>ok</td><td>0</td><td>30</td></tr>
 </table>
 
 ## New leads
 
 <table><tr><th>ID</th><th>Title</th><th>Source URL</th></tr>
-<tr><td>64</td><td>NixOS Homelab: a year in review</td><td>https://discourse.nixos.org/t/81879</td></tr>
 </table>
 
 ## Sources requiring attention

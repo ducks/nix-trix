@@ -9,18 +9,11 @@
     {
       "source": "nixos-links",
       "status": "ok",
-      "new": 1,
-      "duplicates": 29
+      "new": 0,
+      "duplicates": 30
     }
   ],
-  "new_candidates": [
-    [
-      64,
-      "NixOS Homelab: a year in review",
-      "https://discourse.nixos.org/t/81879",
-      "nixos-links"
-    ]
-  ],
+  "new_candidates": [],
   "possible_title_duplicates": [],
   "queue": [
     [
