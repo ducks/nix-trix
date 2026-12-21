@@ -513,6 +513,22 @@
         "nixos-links",
         "pending",
         "2026-12-19 17:54:36"
+      ],
+      [
+        65,
+        "https://discourse.nixos.org/t/81911",
+        "Flatnix: Flatpak-style sandboxing for nixpkgs GUI apps (experimental, LLM-ware)",
+        "nixos-links",
+        "pending",
+        "2026-12-21 21:50:52"
+      ],
+      [
+        66,
+        "https://discourse.nixos.org/t/81910",
+        "Full Time Nix | NixCon 2026 Day \u2163",
+        "nixos-links",
+        "pending",
+        "2026-12-21 21:50:52"
       ]
     ],
     "candidate_details": [
@@ -771,6 +787,14 @@
       [
         64,
         "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81879\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        65,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81911\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        66,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81910\", \"extraction\": \"title-only; untrusted\"}"
       ]
     ],
     "checkpoints": [
@@ -778,13 +802,13 @@
         "nixos-guides",
         null,
         null,
-        "2026-12-20T17:56:09.902634+00:00"
+        "2026-12-21T21:50:47.634359+00:00"
       ],
       [
         "nixos-links",
         null,
         null,
-        "2026-12-20T17:56:09.902634+00:00"
+        "2026-12-21T21:50:47.634359+00:00"
       ]
     ],
     "source_events": [
@@ -899,6 +923,20 @@
         "ok",
         "{\"new\": 0, \"duplicates\": 30}",
         "2026-12-20 17:56:14"
+      ],
+      [
+        17,
+        "nixos-guides",
+        "ok",
+        "{\"new\": 0, \"duplicates\": 30}",
+        "2026-12-21 21:50:49"
+      ],
+      [
+        18,
+        "nixos-links",
+        "ok",
+        "{\"new\": 2, \"duplicates\": 28}",
+        "2026-12-21 21:50:52"
       ]
     ]
   }

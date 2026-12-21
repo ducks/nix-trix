@@ -9,16 +9,29 @@
     {
       "source": "nixos-links",
       "status": "ok",
-      "new": 0,
-      "duplicates": 30
+      "new": 2,
+      "duplicates": 28
     }
   ],
-  "new_candidates": [],
+  "new_candidates": [
+    [
+      65,
+      "Flatnix: Flatpak-style sandboxing for nixpkgs GUI apps (experimental, LLM-ware)",
+      "https://discourse.nixos.org/t/81911",
+      "nixos-links"
+    ],
+    [
+      66,
+      "Full Time Nix | NixCon 2026 Day \u2163",
+      "https://discourse.nixos.org/t/81910",
+      "nixos-links"
+    ]
+  ],
   "possible_title_duplicates": [],
   "queue": [
     [
       "pending",
-      64
+      66
     ]
   ]
 }
