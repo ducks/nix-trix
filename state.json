@@ -529,6 +529,14 @@
         "nixos-links",
         "pending",
         "2026-12-21 21:50:52"
+      ],
+      [
+        67,
+        "https://discourse.nixos.org/t/71531",
+        "Fix your FODs - FODs and security",
+        "nixos-links",
+        "pending",
+        "2026-12-22 20:01:47"
       ]
     ],
     "candidate_details": [
@@ -795,6 +803,10 @@
       [
         66,
         "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81910\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        67,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/71531\", \"extraction\": \"title-only; untrusted\"}"
       ]
     ],
     "checkpoints": [
@@ -802,13 +814,13 @@
         "nixos-guides",
         null,
         null,
-        "2026-12-21T21:50:47.634359+00:00"
+        "2026-12-22T20:01:42.161531+00:00"
       ],
       [
         "nixos-links",
         null,
         null,
-        "2026-12-21T21:50:47.634359+00:00"
+        "2026-12-22T20:01:42.161531+00:00"
       ]
     ],
     "source_events": [
@@ -937,6 +949,20 @@
         "ok",
         "{\"new\": 2, \"duplicates\": 28}",
         "2026-12-21 21:50:52"
+      ],
+      [
+        19,
+        "nixos-guides",
+        "ok",
+        "{\"new\": 0, \"duplicates\": 30}",
+        "2026-12-22 20:01:44"
+      ],
+      [
+        20,
+        "nixos-links",
+        "ok",
+        "{\"new\": 1, \"duplicates\": 29}",
+        "2026-12-22 20:01:47"
       ]
     ]
   }
