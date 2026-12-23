@@ -15,9 +15,9 @@
   ],
   "new_candidates": [
     [
-      67,
-      "Fix your FODs - FODs and security",
-      "https://discourse.nixos.org/t/71531",
+      68,
+      "Ergonomic overrides for Nixpkgs",
+      "https://discourse.nixos.org/t/78081",
       "nixos-links"
     ]
   ],
@@ -25,7 +25,7 @@
   "queue": [
     [
       "pending",
-      67
+      68
     ]
   ]
 }

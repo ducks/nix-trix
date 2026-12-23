@@ -2,7 +2,7 @@
 
 Public source leads only. No recipes published, code executed, or validation claimed.
 
-1 new candidates. Queue: 67 pending
+1 new candidates. Queue: 68 pending
 
 <table><tr><th>Source</th><th>Status</th><th>New</th><th>Seen before</th></tr>
 <tr><td>nixos-guides</td><td>ok</td><td>0</td><td>30</td></tr>
@@ -12,7 +12,7 @@ Public source leads only. No recipes published, code executed, or validation cla
 ## New leads
 
 <table><tr><th>ID</th><th>Title</th><th>Source URL</th></tr>
-<tr><td>67</td><td>Fix your FODs - FODs and security</td><td>https://discourse.nixos.org/t/71531</td></tr>
+<tr><td>68</td><td>Ergonomic overrides for Nixpkgs</td><td>https://discourse.nixos.org/t/78081</td></tr>
 </table>
 
 ## Sources requiring attention
