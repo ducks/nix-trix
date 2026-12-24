@@ -2,7 +2,7 @@
 
 Public source leads only. No recipes published, code executed, or validation claimed.
 
-1 new candidates. Queue: 69 pending
+1 new candidates. Queue: 59 pending, 10 published
 
 <table><tr><th>Source</th><th>Status</th><th>New</th><th>Seen before</th></tr>
 <tr><td>nixos-guides</td><td>ok</td><td>1</td><td>29</td></tr>

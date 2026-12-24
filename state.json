@@ -15,7 +15,7 @@
         "https://discourse.nixos.org/t/77306",
         "Removing Default Apps",
         "nixos-guides",
-        "pending",
+        "published",
         "2026-12-13 20:46:07"
       ],
       [
@@ -55,7 +55,7 @@
         "https://discourse.nixos.org/t/80848",
         "Tip: keeping AI API keys and endpoint config out of my Nix configs",
         "nixos-guides",
-        "pending",
+        "published",
         "2026-12-13 20:46:07"
       ],
       [
@@ -79,7 +79,7 @@
         "https://discourse.nixos.org/t/80471",
         "Setting up calibre-server on NixOS",
         "nixos-guides",
-        "pending",
+        "published",
         "2026-12-13 20:46:07"
       ],
       [
@@ -95,7 +95,7 @@
         "https://discourse.nixos.org/t/80020",
         "Syncthing-config: centralized config for syncthing nodes",
         "nixos-guides",
-        "pending",
+        "published",
         "2026-12-13 20:46:07"
       ],
       [
@@ -111,7 +111,7 @@
         "https://discourse.nixos.org/t/80260",
         "Rebuild NixOS Offline without `system.includeBuildDependencies`",
         "nixos-guides",
-        "pending",
+        "published",
         "2026-12-13 20:46:07"
       ],
       [
@@ -159,7 +159,7 @@
         "https://discourse.nixos.org/t/79812",
         "My Firefox Nix config, including arkenfox user.js elements, extensions, search engines and cosmetic changes",
         "nixos-guides",
-        "pending",
+        "published",
         "2026-12-13 20:46:07"
       ],
       [
@@ -167,7 +167,7 @@
         "https://discourse.nixos.org/t/79833",
         "How to Actually Read Nix Error Messages (Without Crying)",
         "nixos-guides",
-        "pending",
+        "published",
         "2026-12-13 20:46:07"
       ],
       [
@@ -279,7 +279,7 @@
         "https://discourse.nixos.org/t/81762",
         "Nix-quiz: tricky questions about the nix language",
         "nixos-links",
-        "pending",
+        "published",
         "2026-12-13 20:46:10"
       ],
       [
@@ -327,7 +327,7 @@
         "https://discourse.nixos.org/t/81527",
         "After=network.target is a shutdown directive",
         "nixos-links",
-        "pending",
+        "published",
         "2026-12-13 20:46:10"
       ],
       [
@@ -543,7 +543,7 @@
         "https://discourse.nixos.org/t/78081",
         "Ergonomic overrides for Nixpkgs",
         "nixos-links",
-        "pending",
+        "published",
         "2026-12-23 19:42:34"
       ],
       [

@@ -25,7 +25,11 @@
   "queue": [
     [
       "pending",
-      69
+      59
+    ],
+    [
+      "published",
+      10
     ]
   ]
 }
