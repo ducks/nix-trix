@@ -1,0 +1,11 @@
+{
+  "slug": "runtime-token",
+  "record": {
+    "status": "Evaluation passed",
+    "method": "eval",
+    "checked_at": "2026-12-24T08:42:54.194300+00:00",
+    "content_hash": "4c29943b7d238fa1f5198c3951be3f9d026db34bca5934d85e82832447ccbb53",
+    "environment": "bubblewrap; Linux; no network; 45s; 2GiB address space; 64 processes; 2nhrwv91g6ycpyxvhmvc0xs8p92wp4bk-nix-2.24.9; nixpkgs-source=br706si4f8pzjms39n16gnwfbr6qmika-source",
+    "summary": "The assertions in test.nix evaluated to true. Runtime behavior was not checked."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "calibre-library",
+  "record": {
+    "status": "Evaluation passed",
+    "method": "eval",
+    "checked_at": "2026-12-24T08:42:59.751204+00:00",
+    "content_hash": "d95bd9c5da74592b5c79b5a0236b15786d12ccecdd838c918d1984eedc58967a",
+    "environment": "bubblewrap; Linux; no network; 45s; 2GiB address space; 64 processes; 2nhrwv91g6ycpyxvhmvc0xs8p92wp4bk-nix-2.24.9; nixpkgs-source=br706si4f8pzjms39n16gnwfbr6qmika-source",
+    "summary": "The assertions in test.nix evaluated to true. Runtime behavior was not checked."
+  }
+}

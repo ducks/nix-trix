@@ -1,0 +1,11 @@
+{
+  "slug": "retain-nixpkgs",
+  "record": {
+    "status": "Evaluation passed",
+    "method": "eval",
+    "checked_at": "2026-12-24T08:43:01.139868+00:00",
+    "content_hash": "6b0bf496f897c633ae57d27eb57784441ba953aa13cfac80855b139b8bc441b8",
+    "environment": "bubblewrap; Linux; no network; 45s; 2GiB address space; 64 processes; 2nhrwv91g6ycpyxvhmvc0xs8p92wp4bk-nix-2.24.9; nixpkgs-source=br706si4f8pzjms39n16gnwfbr6qmika-source",
+    "summary": "The assertions in test.nix evaluated to true. Runtime behavior was not checked."
+  }
+}

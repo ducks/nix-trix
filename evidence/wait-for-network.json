@@ -1,0 +1,11 @@
+{
+  "slug": "wait-for-network",
+  "record": {
+    "status": "Evaluation passed",
+    "method": "eval",
+    "checked_at": "2026-12-24T08:43:03.670729+00:00",
+    "content_hash": "c3d8115f13732b1c2acad7989456cd66c5e02e7fcd1558217e9da1b6dd68b93e",
+    "environment": "bubblewrap; Linux; no network; 45s; 2GiB address space; 64 processes; 2nhrwv91g6ycpyxvhmvc0xs8p92wp4bk-nix-2.24.9; nixpkgs-source=br706si4f8pzjms39n16gnwfbr6qmika-source",
+    "summary": "The assertions in test.nix evaluated to true. Runtime behavior was not checked."
+  }
+}
