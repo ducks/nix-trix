@@ -3,29 +3,29 @@
     {
       "source": "nixos-guides",
       "status": "ok",
-      "new": 0,
-      "duplicates": 30
+      "new": 1,
+      "duplicates": 29
     },
     {
       "source": "nixos-links",
       "status": "ok",
-      "new": 1,
-      "duplicates": 29
+      "new": 0,
+      "duplicates": 30
     }
   ],
   "new_candidates": [
     [
-      68,
-      "Ergonomic overrides for Nixpkgs",
-      "https://discourse.nixos.org/t/78081",
-      "nixos-links"
+      69,
+      "Select which browser will open links in KDE (WIP)",
+      "https://discourse.nixos.org/t/58267",
+      "nixos-guides"
     ]
   ],
   "possible_title_duplicates": [],
   "queue": [
     [
       "pending",
-      68
+      69
     ]
   ]
 }

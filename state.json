@@ -545,6 +545,14 @@
         "nixos-links",
         "pending",
         "2026-12-23 19:42:34"
+      ],
+      [
+        69,
+        "https://discourse.nixos.org/t/58267",
+        "Select which browser will open links in KDE (WIP)",
+        "nixos-guides",
+        "pending",
+        "2026-12-24 19:40:10"
       ]
     ],
     "candidate_details": [
@@ -819,6 +827,10 @@
       [
         68,
         "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/78081\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        69,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/58267\", \"extraction\": \"title-only; untrusted\"}"
       ]
     ],
     "checkpoints": [
@@ -826,13 +838,13 @@
         "nixos-guides",
         null,
         null,
-        "2026-12-23T19:42:29.518701+00:00"
+        "2026-12-24T19:40:07.925767+00:00"
       ],
       [
         "nixos-links",
         null,
         null,
-        "2026-12-23T19:42:29.518701+00:00"
+        "2026-12-24T19:40:07.925767+00:00"
       ]
     ],
     "source_events": [
@@ -989,6 +1001,20 @@
         "ok",
         "{\"new\": 1, \"duplicates\": 29}",
         "2026-12-23 19:42:34"
+      ],
+      [
+        23,
+        "nixos-guides",
+        "ok",
+        "{\"new\": 1, \"duplicates\": 29}",
+        "2026-12-24 19:40:10"
+      ],
+      [
+        24,
+        "nixos-links",
+        "ok",
+        "{\"new\": 0, \"duplicates\": 30}",
+        "2026-12-24 19:40:13"
       ]
     ]
   }
