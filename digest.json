@@ -3,29 +3,29 @@
     {
       "source": "nixos-guides",
       "status": "ok",
-      "new": 1,
-      "duplicates": 29
+      "new": 0,
+      "duplicates": 30
     },
     {
       "source": "nixos-links",
       "status": "ok",
-      "new": 0,
-      "duplicates": 30
+      "new": 1,
+      "duplicates": 29
     }
   ],
   "new_candidates": [
     [
-      69,
-      "Select which browser will open links in KDE (WIP)",
-      "https://discourse.nixos.org/t/58267",
-      "nixos-guides"
+      70,
+      "Self-hosted Nix flakes on ephemeral GitLab Runners with Attic: measured timings and cache config",
+      "https://discourse.nixos.org/t/81953",
+      "nixos-links"
     ]
   ],
   "possible_title_duplicates": [],
   "queue": [
     [
       "pending",
-      59
+      60
     ],
     [
       "published",

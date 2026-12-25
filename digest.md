@@ -2,17 +2,17 @@
 
 Public source leads only. No recipes published, code executed, or validation claimed.
 
-1 new candidates. Queue: 59 pending, 10 published
+1 new candidates. Queue: 60 pending, 10 published
 
 <table><tr><th>Source</th><th>Status</th><th>New</th><th>Seen before</th></tr>
-<tr><td>nixos-guides</td><td>ok</td><td>1</td><td>29</td></tr>
-<tr><td>nixos-links</td><td>ok</td><td>0</td><td>30</td></tr>
+<tr><td>nixos-guides</td><td>ok</td><td>0</td><td>30</td></tr>
+<tr><td>nixos-links</td><td>ok</td><td>1</td><td>29</td></tr>
 </table>
 
 ## New leads
 
 <table><tr><th>ID</th><th>Title</th><th>Source URL</th></tr>
-<tr><td>69</td><td>Select which browser will open links in KDE (WIP)</td><td>https://discourse.nixos.org/t/58267</td></tr>
+<tr><td>70</td><td>Self-hosted Nix flakes on ephemeral GitLab Runners with Attic: measured timings and cache config</td><td>https://discourse.nixos.org/t/81953</td></tr>
 </table>
 
 ## Sources requiring attention

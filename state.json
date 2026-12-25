@@ -553,6 +553,14 @@
         "nixos-guides",
         "pending",
         "2026-12-24 19:40:10"
+      ],
+      [
+        70,
+        "https://discourse.nixos.org/t/81953",
+        "Self-hosted Nix flakes on ephemeral GitLab Runners with Attic: measured timings and cache config",
+        "nixos-links",
+        "pending",
+        "2026-12-25 19:28:07"
       ]
     ],
     "candidate_details": [
@@ -831,6 +839,10 @@
       [
         69,
         "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked post before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/58267\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        70,
+        "{\"suggested_tags\": [\"flakes\"], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81953\", \"extraction\": \"title-only; untrusted\"}"
       ]
     ],
     "checkpoints": [
@@ -838,13 +850,13 @@
         "nixos-guides",
         null,
         null,
-        "2026-12-24T19:40:07.925767+00:00"
+        "2026-12-25T19:28:01.072839+00:00"
       ],
       [
         "nixos-links",
         null,
         null,
-        "2026-12-24T19:40:07.925767+00:00"
+        "2026-12-25T19:28:01.072839+00:00"
       ]
     ],
     "source_events": [
@@ -1015,6 +1027,20 @@
         "ok",
         "{\"new\": 0, \"duplicates\": 30}",
         "2026-12-24 19:40:13"
+      ],
+      [
+        25,
+        "nixos-guides",
+        "ok",
+        "{\"new\": 0, \"duplicates\": 30}",
+        "2026-12-25 19:28:03"
+      ],
+      [
+        26,
+        "nixos-links",
+        "ok",
+        "{\"new\": 1, \"duplicates\": 29}",
+        "2026-12-25 19:28:07"
       ]
     ]
   }
