@@ -9,18 +9,11 @@
     {
       "source": "nixos-links",
       "status": "ok",
-      "new": 1,
-      "duplicates": 29
+      "new": 0,
+      "duplicates": 30
     }
   ],
-  "new_candidates": [
-    [
-      70,
-      "Self-hosted Nix flakes on ephemeral GitLab Runners with Attic: measured timings and cache config",
-      "https://discourse.nixos.org/t/81953",
-      "nixos-links"
-    ]
-  ],
+  "new_candidates": [],
   "possible_title_duplicates": [],
   "queue": [
     [
