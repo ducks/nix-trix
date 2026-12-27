@@ -9,16 +9,23 @@
     {
       "source": "nixos-links",
       "status": "ok",
-      "new": 0,
-      "duplicates": 30
+      "new": 1,
+      "duplicates": 29
     }
   ],
-  "new_candidates": [],
+  "new_candidates": [
+    [
+      71,
+      "Introducing codegen.nix: Nix functions for schema-driven code generation tools like Buf, Cap'n Proto, and GraphQL",
+      "https://discourse.nixos.org/t/81986",
+      "nixos-links"
+    ]
+  ],
   "possible_title_duplicates": [],
   "queue": [
     [
       "pending",
-      60
+      61
     ],
     [
       "published",
