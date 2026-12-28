@@ -15,9 +15,9 @@
   ],
   "new_candidates": [
     [
-      71,
-      "Introducing codegen.nix: Nix functions for schema-driven code generation tools like Buf, Cap'n Proto, and GraphQL",
-      "https://discourse.nixos.org/t/81986",
+      72,
+      "Introducing systemd.nix, a library of Nix functions for generating systemd units using the NixOS module system, with type schemas built from systemd's own source code",
+      "https://discourse.nixos.org/t/82003",
       "nixos-links"
     ]
   ],
@@ -25,7 +25,7 @@
   "queue": [
     [
       "pending",
-      61
+      62
     ],
     [
       "published",

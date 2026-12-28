@@ -569,6 +569,14 @@
         "nixos-links",
         "pending",
         "2026-12-27 18:35:52"
+      ],
+      [
+        72,
+        "https://discourse.nixos.org/t/82003",
+        "Introducing systemd.nix, a library of Nix functions for generating systemd units using the NixOS module system, with type schemas built from systemd's own source code",
+        "nixos-links",
+        "pending",
+        "2026-12-28 23:30:45"
       ]
     ],
     "candidate_details": [
@@ -855,6 +863,10 @@
       [
         71,
         "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/81986\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        72,
+        "{\"suggested_tags\": [\"systemd\"], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/82003\", \"extraction\": \"title-only; untrusted\"}"
       ]
     ],
     "checkpoints": [
@@ -862,13 +874,13 @@
         "nixos-guides",
         null,
         null,
-        "2026-12-27T18:35:48.365625+00:00"
+        "2026-12-28T23:30:41.780665+00:00"
       ],
       [
         "nixos-links",
         null,
         null,
-        "2026-12-27T18:35:48.365625+00:00"
+        "2026-12-28T23:30:41.780665+00:00"
       ]
     ],
     "source_events": [
@@ -1081,6 +1093,20 @@
         "ok",
         "{\"new\": 1, \"duplicates\": 29}",
         "2026-12-27 18:35:52"
+      ],
+      [
+        31,
+        "nixos-guides",
+        "ok",
+        "{\"new\": 0, \"duplicates\": 30}",
+        "2026-12-28 23:30:43"
+      ],
+      [
+        32,
+        "nixos-links",
+        "ok",
+        "{\"new\": 1, \"duplicates\": 29}",
+        "2026-12-28 23:30:45"
       ]
     ]
   }
