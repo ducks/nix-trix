@@ -9,15 +9,21 @@
     {
       "source": "nixos-links",
       "status": "ok",
-      "new": 1,
-      "duplicates": 29
+      "new": 2,
+      "duplicates": 28
     }
   ],
   "new_candidates": [
     [
-      72,
-      "Introducing systemd.nix, a library of Nix functions for generating systemd units using the NixOS module system, with type schemas built from systemd's own source code",
-      "https://discourse.nixos.org/t/82003",
+      73,
+      "Pin-oci.nix: a lockfile for virtualisation.oci-containers",
+      "https://discourse.nixos.org/t/82019",
+      "nixos-links"
+    ],
+    [
+      74,
+      "R3x: A framework on top of den with yubikey integration, vaultix, M:M host<->user and much more",
+      "https://discourse.nixos.org/t/82009",
       "nixos-links"
     ]
   ],
@@ -25,7 +31,7 @@
   "queue": [
     [
       "pending",
-      62
+      64
     ],
     [
       "published",

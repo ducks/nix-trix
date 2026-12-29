@@ -577,6 +577,22 @@
         "nixos-links",
         "pending",
         "2026-12-28 23:30:45"
+      ],
+      [
+        73,
+        "https://discourse.nixos.org/t/82019",
+        "Pin-oci.nix: a lockfile for virtualisation.oci-containers",
+        "nixos-links",
+        "pending",
+        "2026-12-29 20:57:29"
+      ],
+      [
+        74,
+        "https://discourse.nixos.org/t/82009",
+        "R3x: A framework on top of den with yubikey integration, vaultix, M:M host<->user and much more",
+        "nixos-links",
+        "pending",
+        "2026-12-29 20:57:29"
       ]
     ],
     "candidate_details": [
@@ -867,6 +883,14 @@
       [
         72,
         "{\"suggested_tags\": [\"systemd\"], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/82003\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        73,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/82019\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        74,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/82009\", \"extraction\": \"title-only; untrusted\"}"
       ]
     ],
     "checkpoints": [
@@ -874,13 +898,13 @@
         "nixos-guides",
         null,
         null,
-        "2026-12-28T23:30:41.780665+00:00"
+        "2026-12-29T20:57:24.020120+00:00"
       ],
       [
         "nixos-links",
         null,
         null,
-        "2026-12-28T23:30:41.780665+00:00"
+        "2026-12-29T20:57:24.020120+00:00"
       ]
     ],
     "source_events": [
@@ -1107,6 +1131,20 @@
         "ok",
         "{\"new\": 1, \"duplicates\": 29}",
         "2026-12-28 23:30:45"
+      ],
+      [
+        33,
+        "nixos-guides",
+        "ok",
+        "{\"new\": 0, \"duplicates\": 30}",
+        "2026-12-29 20:57:26"
+      ],
+      [
+        34,
+        "nixos-links",
+        "ok",
+        "{\"new\": 2, \"duplicates\": 28}",
+        "2026-12-29 20:57:29"
       ]
     ]
   }
