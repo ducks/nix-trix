@@ -593,6 +593,14 @@
         "nixos-links",
         "pending",
         "2026-12-29 20:57:29"
+      ],
+      [
+        75,
+        "https://discourse.nixos.org/t/82036",
+        "Sonduit: Use your Android phone as a PipeWire mic and speaker (Nix flake, NixOS & Home Manager modules)",
+        "nixos-links",
+        "pending",
+        "2026-12-30 20:26:28"
       ]
     ],
     "candidate_details": [
@@ -891,6 +899,10 @@
       [
         74,
         "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/82009\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        75,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/82036\", \"extraction\": \"title-only; untrusted\"}"
       ]
     ],
     "checkpoints": [
@@ -898,13 +910,13 @@
         "nixos-guides",
         null,
         null,
-        "2026-12-29T20:57:24.020120+00:00"
+        "2026-12-30T20:26:24.040509+00:00"
       ],
       [
         "nixos-links",
         null,
         null,
-        "2026-12-29T20:57:24.020120+00:00"
+        "2026-12-30T20:26:24.040509+00:00"
       ]
     ],
     "source_events": [
@@ -1145,6 +1157,20 @@
         "ok",
         "{\"new\": 2, \"duplicates\": 28}",
         "2026-12-29 20:57:29"
+      ],
+      [
+        35,
+        "nixos-guides",
+        "ok",
+        "{\"new\": 0, \"duplicates\": 30}",
+        "2026-12-30 20:26:26"
+      ],
+      [
+        36,
+        "nixos-links",
+        "ok",
+        "{\"new\": 1, \"duplicates\": 29}",
+        "2026-12-30 20:26:28"
       ]
     ]
   }
