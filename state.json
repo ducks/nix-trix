@@ -601,6 +601,30 @@
         "nixos-links",
         "pending",
         "2026-12-30 20:26:28"
+      ],
+      [
+        76,
+        "https://discourse.nixos.org/t/82045",
+        "Full Time Nix | Determinate Nix 3.25",
+        "nixos-links",
+        "pending",
+        "2026-12-31 20:41:54"
+      ],
+      [
+        77,
+        "https://discourse.nixos.org/t/79496",
+        "Faster and easier x86_64 linux building on Apple Silicon",
+        "nixos-links",
+        "pending",
+        "2026-12-31 20:41:54"
+      ],
+      [
+        78,
+        "https://discourse.nixos.org/t/79491",
+        "Nix-derivation 0.1",
+        "nixos-links",
+        "pending",
+        "2026-12-31 20:41:54"
       ]
     ],
     "candidate_details": [
@@ -903,6 +927,18 @@
       [
         75,
         "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/82036\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        76,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/82045\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        77,
+        "{\"suggested_tags\": [\"build\"], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/79496\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        78,
+        "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/79491\", \"extraction\": \"title-only; untrusted\"}"
       ]
     ],
     "checkpoints": [
@@ -910,13 +946,13 @@
         "nixos-guides",
         null,
         null,
-        "2026-12-30T20:26:24.040509+00:00"
+        "2026-12-31T20:41:49.053399+00:00"
       ],
       [
         "nixos-links",
         null,
         null,
-        "2026-12-30T20:26:24.040509+00:00"
+        "2026-12-31T20:41:49.053399+00:00"
       ]
     ],
     "source_events": [
@@ -1171,6 +1207,20 @@
         "ok",
         "{\"new\": 1, \"duplicates\": 29}",
         "2026-12-30 20:26:28"
+      ],
+      [
+        37,
+        "nixos-guides",
+        "ok",
+        "{\"new\": 0, \"duplicates\": 30}",
+        "2026-12-31 20:41:51"
+      ],
+      [
+        38,
+        "nixos-links",
+        "ok",
+        "{\"new\": 3, \"duplicates\": 27}",
+        "2026-12-31 20:41:54"
       ]
     ]
   }

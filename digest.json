@@ -9,15 +9,27 @@
     {
       "source": "nixos-links",
       "status": "ok",
-      "new": 1,
-      "duplicates": 29
+      "new": 3,
+      "duplicates": 27
     }
   ],
   "new_candidates": [
     [
-      75,
-      "Sonduit: Use your Android phone as a PipeWire mic and speaker (Nix flake, NixOS & Home Manager modules)",
-      "https://discourse.nixos.org/t/82036",
+      76,
+      "Full Time Nix | Determinate Nix 3.25",
+      "https://discourse.nixos.org/t/82045",
+      "nixos-links"
+    ],
+    [
+      77,
+      "Faster and easier x86_64 linux building on Apple Silicon",
+      "https://discourse.nixos.org/t/79496",
+      "nixos-links"
+    ],
+    [
+      78,
+      "Nix-derivation 0.1",
+      "https://discourse.nixos.org/t/79491",
       "nixos-links"
     ]
   ],
@@ -25,7 +37,7 @@
   "queue": [
     [
       "pending",
-      65
+      68
     ],
     [
       "published",
