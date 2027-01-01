@@ -9,30 +9,11 @@
     {
       "source": "nixos-links",
       "status": "ok",
-      "new": 3,
-      "duplicates": 27
+      "new": 0,
+      "duplicates": 30
     }
   ],
-  "new_candidates": [
-    [
-      76,
-      "Full Time Nix | Determinate Nix 3.25",
-      "https://discourse.nixos.org/t/82045",
-      "nixos-links"
-    ],
-    [
-      77,
-      "Faster and easier x86_64 linux building on Apple Silicon",
-      "https://discourse.nixos.org/t/79496",
-      "nixos-links"
-    ],
-    [
-      78,
-      "Nix-derivation 0.1",
-      "https://discourse.nixos.org/t/79491",
-      "nixos-links"
-    ]
-  ],
+  "new_candidates": [],
   "possible_title_duplicates": [],
   "queue": [
     [
