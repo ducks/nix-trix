@@ -625,6 +625,14 @@
         "nixos-links",
         "pending",
         "2026-12-31 20:41:54"
+      ],
+      [
+        79,
+        "https://discourse.nixos.org/t/82061",
+        "Capsa \u2013 Live SQLite backups and automated restore checks with Restic",
+        "nixos-links",
+        "pending",
+        "2027-01-02 19:07:47"
       ]
     ],
     "candidate_details": [
@@ -939,6 +947,10 @@
       [
         78,
         "{\"suggested_tags\": [], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/79491\", \"extraction\": \"title-only; untrusted\"}"
+      ],
+      [
+        79,
+        "{\"suggested_tags\": [\"sqlite\"], \"difficulty\": \"unassigned\", \"category\": \"unassigned\", \"problem\": null, \"example\": null, \"validation_plan\": null, \"review_required\": [\"technique\", \"duplicate\", \"attribution\", \"license\", \"example\", \"validation\"], \"source_license\": \"Review each linked original source before adapting; reference metadata only\", \"attribution\": \"https://discourse.nixos.org/t/82061\", \"extraction\": \"title-only; untrusted\"}"
       ]
     ],
     "checkpoints": [
@@ -946,13 +958,13 @@
         "nixos-guides",
         null,
         null,
-        "2027-01-01T21:00:22.153333+00:00"
+        "2027-01-02T19:07:42.818946+00:00"
       ],
       [
         "nixos-links",
         null,
         null,
-        "2027-01-01T21:00:22.153333+00:00"
+        "2027-01-02T19:07:42.818946+00:00"
       ]
     ],
     "source_events": [
@@ -1235,6 +1247,20 @@
         "ok",
         "{\"new\": 0, \"duplicates\": 30}",
         "2027-01-01 21:00:26"
+      ],
+      [
+        41,
+        "nixos-guides",
+        "ok",
+        "{\"new\": 0, \"duplicates\": 30}",
+        "2027-01-02 19:07:45"
+      ],
+      [
+        42,
+        "nixos-links",
+        "ok",
+        "{\"new\": 1, \"duplicates\": 29}",
+        "2027-01-02 19:07:47"
       ]
     ]
   }

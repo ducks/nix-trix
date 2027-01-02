@@ -9,16 +9,23 @@
     {
       "source": "nixos-links",
       "status": "ok",
-      "new": 0,
-      "duplicates": 30
+      "new": 1,
+      "duplicates": 29
     }
   ],
-  "new_candidates": [],
+  "new_candidates": [
+    [
+      79,
+      "Capsa \u2013 Live SQLite backups and automated restore checks with Restic",
+      "https://discourse.nixos.org/t/82061",
+      "nixos-links"
+    ]
+  ],
   "possible_title_duplicates": [],
   "queue": [
     [
       "pending",
-      68
+      69
     ],
     [
       "published",
